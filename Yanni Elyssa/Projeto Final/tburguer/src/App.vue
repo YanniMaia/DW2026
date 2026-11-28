@@ -10,7 +10,7 @@ import NavBarComponent from "./components/NavBarComponent.vue";
 
 export default {
   name: "App",
-  components: { BannerComponent, NavBarComponent},
+  components: { BannerComponent, NavBarComponent },
 };
 </script>
 
@@ -36,4 +36,3 @@ nav a.router-link-exact-active {
   color: #42b983;
 }
 </style>
-
