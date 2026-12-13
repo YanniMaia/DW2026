@@ -2,9 +2,9 @@
 
 Aplicação Vue 3 onde o cliente **monta o seu próprio gloss labial**: escolhe o gloss base, o acabamento, os aromas e os extras. O projeto partiu do T-Burguer feito em sala e mantém o mesmo formato do site (navbar, banner, cardápio em cards, configuração de pedido e lista de pedidos).
 
-- **Site publicado (Vercel):** COLE_AQUI_O_LINK_DA_VERCEL
-- **API publicada (json-server no Render):** COLE_AQUI_O_LINK_DO_RENDER
-- **Repositório da API:** COLE_AQUI_O_LINK_DO_REPOSITORIO_api-tgloss
+- **Site publicado (Vercel):** https://t-gloss.vercel.app
+- **API publicada (json-server no Render):** https://api-tgloss.onrender.com
+- **Repositório da API:** https://github.com/YanniMaia/api-tgloss
 
 ## O que foi feito
 
